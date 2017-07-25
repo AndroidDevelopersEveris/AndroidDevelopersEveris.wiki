@@ -1,1 +1,1 @@
-Android developer team
+clean code , solid , firebase , push notification , realm , retrofit , material design , android wear 
